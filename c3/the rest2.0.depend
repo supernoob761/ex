@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1756821231 source:c:\users\pc\documents\c\the rest2.0\main.c
+	<stdio.h>
+	<stdlib.h>
+
